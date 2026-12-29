@@ -461,3 +461,50 @@ bdi[lang=ar]{display:block;font-family:Arabic,Arial,sans-serif;letter-spacing:no
   .roles .organization strong{font-size:.92rem}
   .roles .org-mark.aramco{width:80px}
 }
+
+/* Charcoal and navy */
+:root[data-palette=charcoal]{
+  color-scheme:dark; --base:#101113;--surface:#222326;--steel:#51545a;--navy:#192f4c;--ink:#e4e7eb;
+  --text:color-mix(in srgb,var(--ink) 77%,var(--steel));--blue:var(--ink);--line:color-mix(in srgb,var(--steel) 70%,var(--base));
+  --wash:var(--navy);--card-end:var(--navy);--spot:color-mix(in srgb,var(--ink) 62%,var(--navy));
+  --art:url(charcoal.webp)
+}
+[data-art=charcoal] body{background:var(--base)}
+[data-art=charcoal] .hero{background:linear-gradient(130deg,var(--base) 5%,var(--navy) 92%)}
+[data-art=charcoal] .grid{opacity:.17;background-image:linear-gradient(to right,#e4e7eb50 1px,transparent 1px),linear-gradient(to bottom,#e4e7eb50 1px,transparent 1px)}
+[data-art=charcoal] :is(header.scrolled,header.open,.open nav){background:#192f4cf7;box-shadow:0 1px 0 #e4e7eb24}
+[data-art=charcoal] nav a:not([aria-current]):not(:hover){color:var(--text)}
+[data-art=charcoal] :is(.eyebrow,.meta,.tag){color:var(--text)}
+[data-art=charcoal] :is(.btn.contact,.btn.cv,.btn.dismiss){border-color:#e4e7eb77;background:#22232670}
+[data-art=charcoal] .btn.primary,[data-art=charcoal] .cv-foot .download{background:var(--ink);color:var(--navy)}
+[data-art=charcoal] .btn:hover,[data-art=charcoal] .cv-foot .download:hover{background:var(--navy);border-color:var(--spot);color:var(--ink)}
+[data-art=charcoal] .point span{background:#192f4cf2;border-color:#e4e7eb88;color:var(--ink)}
+[data-art=charcoal] .point:is(:hover,:focus-visible) span{background:var(--base);border-color:var(--ink)}
+[data-art=charcoal] .point:after{background:var(--ink);box-shadow:0 0 0 3px var(--navy),0 0 0 4px var(--ink),0 0 0 10px #e4e7eb26}
+[data-art=charcoal] .point:before{border-color:var(--spot)}
+[data-art=charcoal] .filters button[aria-pressed=true],[data-art=charcoal] .tools span{background:var(--navy);color:var(--ink)}
+[data-art=charcoal] .expand{background:#10111380;color:var(--ink)}
+[data-art=charcoal] .card:hover .expand{background:var(--ink);color:var(--navy)}
+[data-art=charcoal] .cover{background:var(--navy)}
+[data-art=charcoal] .organization .org-mark{mix-blend-mode:normal;background:#fff;box-shadow:0 0 0 5px white;border-radius:2px;margin:5px}
+[data-art=charcoal] .organization .field,[data-art=charcoal] .organization strong{border-color:var(--steel)}
+[data-art=charcoal] .credential-badge{border-radius:50%}
+[data-art=charcoal] .credential-badge[src$="power-bi.png"]{border-radius:0}
+[data-art=charcoal] .credential-badge[src$="ielts.png"]{height:30px;border-radius:5px;background:white;object-fit:cover}
+[data-art=charcoal] footer{background:linear-gradient(118deg,var(--navy) 24%,var(--base) 112%)}
+[data-art=charcoal] .business-card{background:linear-gradient(114deg,var(--base) -12%,var(--navy) 65%);color:var(--ink);outline:1px solid var(--steel)}
+[data-art=charcoal] .bottom{border-color:var(--steel)}
+[data-art=charcoal] #feedback:not(:empty){background:var(--ink);color:var(--base)}
+[data-art=charcoal] dialog{background:var(--surface);outline:1px solid var(--steel)}
+[data-art=charcoal] dialog::backdrop{background:#101113bd}
+[data-art=charcoal] :is(.cv-scroll,.close,.close-cv){background:var(--base)}
+[data-art=charcoal] :is(.close,.close-cv):hover{background:var(--navy)}
+[data-art=charcoal] :focus-visible{outline-color:var(--ink)}
+[data-art=charcoal] #experience{background:linear-gradient(112deg,var(--navy),#131f30 68%,#161d27);--line:#e4e7eb32}
+[data-art=charcoal] .hero .btn.cv{background:var(--navy);color:var(--ink);border-color:#e4e7eb61}
+[data-art=charcoal] .hero .btn.cv:hover{background:var(--ink);color:var(--navy)}
+[data-art=charcoal] .btn.contact:not(:hover){background:#192f4c99}
+[data-art=charcoal] .cv-head,[data-art=charcoal] .cv-foot{background:var(--navy)}
+[data-art=charcoal] #case{background:linear-gradient(148deg,var(--navy) -10%,var(--surface) 60%)}
+[data-art=charcoal] .tag.organization{min-height:47px}
+[data-art=charcoal] #experience :is(.field,strong){border-color:#e4e7eb52}
