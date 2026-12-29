@@ -85,7 +85,12 @@ h2{font-size:clamp(2.5rem,3.55vw,3.75rem);letter-spacing:-.065em}
 .quals article>div{flex:1;min-width:0}
 .quals{--badge-size:60px}
 .credential-badge{display:block;flex:none;object-fit:contain;width:var(--badge-size);height:var(--badge-size)}
-.credential-badge[src$="pmp.jpg"]{object-position:center;transform:translateX(2.5%)}
+/* Keep the column aligned while trimming margins around the original seals. */
+.credential-badge[src$="pmp.jpg"]{clip-path:circle(41.8% at 47.45% 49.2%);transform:scale(.92) translate(2.55%,.8%)}
+.credential-badge[src$="cdmp.jpg"]{clip-path:circle(43.1% at 50.4% 49.55%);transform:translate(-.4%,.45%)}
+.credential-badge[src$="ibm-sql.png"]{clip-path:ellipse(47.1% 47.7% at 50% 49.65%)}
+.credential-badge[src$="power-bi.png"]{clip-path:url(#power-bi-outline)}
+.credential-badge[src$="ielts.png"]{height:calc(var(--badge-size) * .6);object-fit:cover;filter:url(#ielts-ink);transform:translateX(-2.5%)}
 .quals h3,.education h3{font-size:1.22rem;letter-spacing:-.03em;line-height:1.35}
 .quals p{margin-top:5px}
 .quals a{padding:10px 0 10px 10px;color:var(--blue);text-decoration:underline;text-underline-offset:5px}
@@ -495,9 +500,7 @@ bdi[lang=ar]{display:block;font-family:Arabic,Arial,sans-serif;letter-spacing:no
 [data-art=charcoal] .aramco img{clip-path:inset(0 33% 0 0);filter:grayscale(1) invert(1) brightness(1.55);mix-blend-mode:screen}
 [data-art=charcoal] .aramco::after{content:"";position:absolute;right:.6%;top:50%;transform:translateY(-50%);width:29.5%;aspect-ratio:1;background:url(logos/aramco.jpg) 99.2% 49.8% / 339% auto no-repeat}
 [data-art=charcoal] .organization .field,[data-art=charcoal] .organization strong{border-color:var(--steel)}
-[data-art=charcoal] .credential-badge{border-radius:50%}
-[data-art=charcoal] .credential-badge[src$="power-bi.png"]{border-radius:0}
-[data-art=charcoal] .credential-badge[src$="ielts.png"]{height:calc(var(--badge-size) * .6);border-radius:5px;background:white;object-fit:cover}
+[data-art=charcoal] .credential-badge[src$="ielts.png"]{filter:url(#ielts-ink) brightness(1.35)}
 [data-art=charcoal] footer{background:linear-gradient(118deg,var(--navy) 24%,var(--base) 112%)}
 [data-art=charcoal] .business-card{background:linear-gradient(114deg,var(--base) -12%,var(--navy) 65%);color:var(--ink);outline:1px solid var(--steel)}
 [data-art=charcoal] .bottom{border-color:var(--steel)}

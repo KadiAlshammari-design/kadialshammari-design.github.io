@@ -9,11 +9,22 @@
   <link rel="icon" href="mark.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/Inter_700Bold.ttf" as="font" type="font/ttf" crossorigin>
   <script src="palette.js"></script>
-  <link rel="stylesheet" href="style.css?v=b412d762">
+  <link rel="stylesheet" href="style.css?v=3e2145d9">
   <script src="work.js" defer></script>
 </head>
 <body>
   <svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+    <defs>
+      <!-- Follow the outside of the Microsoft shield, including its ribbon. -->
+      <clipPath id="power-bi-outline" clipPathUnits="objectBoundingBox">
+        <path transform="scale(.001953125)" fill="black" stroke="none"
+          d="M256 19 Q264 19 273 22 L401 61 Q423 69 423 94 V185 L466 194 Q486 198 484 218 L464 315 Q460 336 441 332 L423 329 C423 405 326 466 256 491 C186 466 89 405 89 329 L71 332 Q52 336 48 315 L28 218 Q26 198 46 194 L89 185 V94 Q89 69 111 61 L239 22 Q248 19 256 19Z"/>
+      </clipPath>
+      <!-- Convert the white space around the red IELTS lettering to transparency. -->
+      <filter id="ielts-ink" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+        <feColorMatrix values="0 0 0 0 .89  0 0 0 0 .09  0 0 0 0 .22  0 -1.14 0 1.12 0"/>
+      </filter>
+    </defs>
     <symbol viewBox="0 0 24 24" id="paper"><path d="M6 2h8l5 5v14a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1ZM14 2v6h5M9 12h6m-6 4h5"/></symbol>
     <symbol viewBox="0 0 24 24" id="minus"><path d="M4 12h16"/></symbol>
     <symbol viewBox="0 0 24 24" id="phone"><path d="M6 3H4Q2 3 2 5c0 9 8 17 17 17q2 0 2-2v-3l-5-2-2 2c-3-1-6-4-7-7l2-2-2-5z"/></symbol>
