@@ -83,7 +83,8 @@ h2{font-size:clamp(2.5rem,3.55vw,3.75rem);letter-spacing:-.065em}
 .education{margin-top:44px;max-width:340px}
 .quals article{display:flex;gap:16px;align-items:center}
 .quals article>div{flex:1;min-width:0}
-.credential-badge{display:block;flex:none;object-fit:contain}
+.quals{--badge-size:60px}
+.credential-badge{display:block;flex:none;object-fit:contain;width:var(--badge-size);height:var(--badge-size)}
 .credential-badge[src$="pmp.jpg"]{object-position:center;transform:translateX(2.5%)}
 .quals h3,.education h3{font-size:1.22rem;letter-spacing:-.03em;line-height:1.35}
 .quals p{margin-top:5px}
@@ -170,12 +171,12 @@ dialog::backdrop{background:#04133299;backdrop-filter:blur(5px)}
   .split>div:first-child>p,footer p{font-size:1rem}
   .quals article+article{margin-top:20px;padding-top:20px}
   .quals article{gap:12px}
-  .credential-badge{width:44px;height:44px}
+  .quals{--badge-size:52px}
   #details{padding:30px 24px 24px}
   .dialog-foot{padding:0 24px 28px}
 }
 @media(max-width:560px){
-  .quals article{display:grid;grid-template-columns:44px minmax(0,1fr);row-gap:0}
+  .quals article{display:grid;grid-template-columns:var(--badge-size) minmax(0,1fr);row-gap:0}
   .quals h3{font-size:1.08rem}
   .quals a{grid-column:2;justify-self:start;padding:8px 0 6px}
   #cards{grid-template-columns:minmax(0,1fr);row-gap:36px}
@@ -486,11 +487,17 @@ bdi[lang=ar]{display:block;font-family:Arabic,Arial,sans-serif;letter-spacing:no
 [data-art=charcoal] .expand{background:#10111380;color:var(--ink)}
 [data-art=charcoal] .card:hover .expand{background:var(--ink);color:var(--navy)}
 [data-art=charcoal] .cover{background:var(--navy)}
-[data-art=charcoal] .organization .org-mark{mix-blend-mode:normal;background:#fff;box-shadow:0 0 0 5px white;border-radius:2px;margin:5px}
+/* Keep the marks legible on dark surfaces without surrounding tiles. */
+[data-art=charcoal] .organization .org-mark{mix-blend-mode:normal;margin-block:5px}
+[data-art=charcoal] .abis img{filter:invert(1) hue-rotate(180deg) brightness(1.15)}
+[data-art=charcoal] .ncc img{filter:invert(1) hue-rotate(180deg);mix-blend-mode:screen}
+/* Screen the white paper out of the wordmark, retaining the original full-color star. */
+[data-art=charcoal] .aramco img{clip-path:inset(0 33% 0 0);filter:grayscale(1) invert(1) brightness(1.55);mix-blend-mode:screen}
+[data-art=charcoal] .aramco::after{content:"";position:absolute;right:.6%;top:50%;transform:translateY(-50%);width:29.5%;aspect-ratio:1;background:url(logos/aramco.jpg) 99.2% 49.8% / 339% auto no-repeat}
 [data-art=charcoal] .organization .field,[data-art=charcoal] .organization strong{border-color:var(--steel)}
 [data-art=charcoal] .credential-badge{border-radius:50%}
 [data-art=charcoal] .credential-badge[src$="power-bi.png"]{border-radius:0}
-[data-art=charcoal] .credential-badge[src$="ielts.png"]{height:30px;border-radius:5px;background:white;object-fit:cover}
+[data-art=charcoal] .credential-badge[src$="ielts.png"]{height:calc(var(--badge-size) * .6);border-radius:5px;background:white;object-fit:cover}
 [data-art=charcoal] footer{background:linear-gradient(118deg,var(--navy) 24%,var(--base) 112%)}
 [data-art=charcoal] .business-card{background:linear-gradient(114deg,var(--base) -12%,var(--navy) 65%);color:var(--ink);outline:1px solid var(--steel)}
 [data-art=charcoal] .bottom{border-color:var(--steel)}
